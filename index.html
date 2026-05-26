@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAU Website</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Iosevka Charon Mono -->
+  <link href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka/index.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="media/CAU.png" type="image/png">
+  <link rel="shortcut icon" href="media/CAU.png" type="image/png">
+</head>
+<body class="bg-gray-50 font-sans">
+
+<!-- HEADER -->
+<!-- HEADER -->
+ <header id="main-header" class="header sticky top-0">
+
+  <div id="header-inner" class="container mx-auto flex items-center justify-between py-4 px-6">
+
+    <!-- LOGO + TEXT -->
+    <div class="flex items-center space-x-4">
+      <img src="media/CAU.png" alt="CAU Logo" class="h-20 w-auto object-contain">
+      <span class="cau-gradient text-3xl font-bold">Cultural Affairs Unit</span>
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="nav-menu" class="nav-menu">
+
+      <a href="index.html" class="nav-item">Home</a>
+      <a href="About.html" class="nav-item">About</a>
+      <a href="#footer" class="nav-item">Contact</a>
+      <a href="#engagement" class="nav-item">Engagement</a>
+      <a href="#news" class="nav-item">Announcement</a>
+
+      <!-- Dropdown -->
+      <div class="dropdown">
+      <button class="nav-item" id="dropdown-toggle">Public Information ︾</button>
+      <div class="dropdown-content" id="dropdown-menu">
+          <a href="publicinformation.html#sop" class="dropdown-item">SOP</a>
+          <a href="publicinformation.html#legal" class="dropdown-item">Legal Bases</a>
+          <a href="About.html#org" class="dropdown-item">Organizational Structure</a>
+          <a href="About.html#song" class="dropdown-item">RTU Song Lyrics</a>
+        </div>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+<!-- CAROUSEL SECTION -->
+<section class="carousel-section  bg-gray-50">
+  <div class="w-full relative">
+
+    <!-- Carousel Wrapper -->
+    <div id="carousel" class="overflow-hidden relative  shadow-lg">
+
+      <!-- Slides -->
+      <div class="carousel-inner flex transition-transform duration-500">
+
+        <div class="carousel-item flex-shrink-0 w-full ">
+          <img src="media/2026_NEW_WEBSITE_RIZAL-TECHNOLOGICAL-UNIVERSITY-1.gif" alt="Slide 1" class="w-full  object-cover rounded-lg">
+        </div>
+
+        <div class="carousel-item flex-shrink-0 w-full">
+          <img src="media/2026_NEW_WEBSITE_RIZAL-TECHNOLOGICAL-UNIVERSITY-4.gif" alt="Slide 3" class="w-full  object-cover rounded-lg">
+        </div>
+
+        <div class="carousel-item flex-shrink-0 w-full">
+          <img src="media/NEW_WEBSITE_RIZAL-TECHNOLOGICAL-UNIVERSITY-6.gif" alt="Slide 2" class="w-full object-cover rounded-lg">
+        </div>
+
+        <div class="carousel-item flex-shrink-0 w-full">
+          <img src="media/NEW_WEBSITE_RIZAL-TECHNOLOGICAL-UNIVERSITY-7.gif" alt="Slide 3" class="w-full    object-cover rounded-lg">
+        </div>
+
+      </div>
+
+      <!-- Navigation Buttons -->
+     <button id="prev" class="hidden absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/70 hover:bg-white/90 text-gray-800 p-2 rounded-full shadow-lg z-10">&#10094;</button>
+     <button id="next" class="hidden absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/70 hover:bg-white/90 text-gray-800 p-2 rounded-full shadow-lg z-10">&#10095;</button>
+
+      <!-- Indicators -->
+      <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CULTURAL AFFAIRS HEAD SECTION -->
+<section class="head-section py-16">
+  <div class="container mx-auto flex flex-col md:flex-row md:space-x-12 items-start">
+
+    <!-- Left Column: Head Picture + Message -->
+  <div class="flex-shrink-0 w-full md:w-96 flex flex-col items-center space-y-4 mb-8 md:mb-0">
+
+  <img src="media/CAU HEAD.png"
+       class="rounded-full w-40 h-40 object-cover border-4 border-blue-800 shadow-[0_0_20px_rgba(30,64,175,0.5)]">
+
+  <h3 class="text-2xl font-bold text-white text-center">
+    Asst. Prof. Evelyn C. Dagami
+  </h3>
+
+  <h4 class="text-l font-bold text-white text-center">
+    Head of Cultural Affairs Unit
+  </h4>
+
+  <div class="bg-white/80 backdrop-blur-md p-8 rounded-3xl border border-blue-200 shadow-xl text-gray-800 text-center hover:scale-105 transition duration-300 md:w-[310px]">
+    <p>
+      The Cultural Affairs Unit who have passed on our traditions, our culture, and the stories from one generation to the next.
+       You revitalize traditions and motivate change through your artistic endeavors in music, instrumental, dance, theater, 
+       and visual art. To encourage and commemorate your path, we live in a world where things move at a breakneck pace, but 
+       your art makes us stop, look, and feel.  You are incredibly passionate. 
+       Your influence knows no bounds, regardless of the size of the stage or the number of spectators. 
+    </p>
+  </div>
+
+</div>
+    <!-- Right Column: University Mandate, Mission, Vision, Philosophy -->
+    <div class="flex-1 bg-white/80 backdrop-blur-md p-8 rounded-xl shadow-lg">
+
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">History of Cultural Affairs Unit</h2>
+      <p class="text-gray-800 mb-4">
+        In 1986, Teatro Rizalia was founded and was formally recognized as an official cultural
+organization of Rizal Technological University, then Rizal Technological Colleges. Teatro Rizalia was under the Department of Cultural Affairs. The organization’s mission is to foster and maintain the cultural heritage of the Filipino people through theatrical presentations and related activities. This was the time when the cultural troupe was based in Pasig Campus. Boni student members had to go to Pasig for training. Teatro Rizalia became a very much-loved organization for the students. Hundreds of students joined for membership. This then prompted a series of successful performances.
+
+      </p>
+
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Cultural Affairs Unit Description</h2>
+      <p class="text-gray-800 mb-4">
+        The Cultural Affairs Unit (CAU) cultivates innovative, creative, and multi-talented artists that contribute to the preservation and fostering of national culture and multicultural heritage.
+      </p>
+
+
+      <h2 class="text-2xl font-bold text-blue-800 mt-6 mb-2">Cultural Affairs Unit Goals</h2>
+      <p class="text-gray-800 mb-4">
+      Internationalization of CAU visual and performing arts and its sustainability: Geared to meeting ASEAN demands, integration, and international standards.
+      </p>
+
+      <h2 class="text-2xl font-bold text-blue-800 mt-6 mb-2">Cultural Affairs Unit Objectives</h2>
+      <p class="text-gray-800 mb-4">
+         The unit aims to foster cultural awareness and sensitivity, inculcate values, and provide flexibility and 
+         accommodation to inclusive education by maintaining strong national and international partnerships in order 
+         to generate support beneficial to the entire University.
+      </p>
+
+      <h2 class="text-2xl font-bold text-blue-800 mt-6 mb-2">PHILOSOPHY</h2>
+      <p class="text-gray-800">
+        The Rizal Technological University believes in nurturing the creative potentials of Filipinos to excel in a dynamic world order and advocates commitment to global peace and sustainable development along with sense of moral responsibility and cultural patronage.
+        <br> <br>
+        Naniniwala ang Rizal Technological University sa pangangalaga sa malikhaing potensyal ng mga Filipino upang manguna sa pabago-bagong takbo ng mundo at magtaguyod ng komitment patungo sa pandaigdigang kapayapaan at napananatiling pag-unlad kasabay ng moral na responsibilidad at kultural na pagtangkilik.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="engagement" class="gallery-section py-20 bg-gray-100">
+  <div class="container mx-auto px-6">
+
+    <!-- Title -->
+    <h2 class="text-4xl font-bold text-center text-blue-900 mb-12 fade-in">
+      Achievements Gallery
+    </h2>
+
+    <!-- GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+
+      <!-- ITEM 1 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery1.jpg">
+        <div class="overlay"><h3> PASUC Regional Cultural and Arts Festival 2026  Kundiman – Champion</h3></div>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery2.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 Vocal Duet – Champion</h3></div>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery3.jpg">
+        <div class="overlay"><h3>PASUC National Culture and the Arts Festival 2026 𝗖𝗛𝗔𝗠𝗣𝗜𝗢𝗡𝗦 of the Pangdalawang Pag-arte competition </h3></div>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery4.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026  4th Place 𝘾𝙤𝙣𝙩𝙚𝙢𝙥𝙤𝙧𝙖𝙧𝙮 𝘿𝙖𝙣𝙘𝙚 – 𝙎𝙖 𝙏𝙞𝙢𝙗𝙖𝙣𝙜𝙖𝙣 𝙖𝙣𝙜 𝙃𝙪𝙨𝙩𝙞𝙨𝙮𝙖 </h3></div>
+      </div>
+
+            <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery5.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 2nd Place Solo Banduria</h3></div>
+      </div>
+
+            <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery6.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 4th Place Classical Guitar</h3></div>
+      </div>
+
+                  <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery7.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 1st Place Extemporaneous Speech</h3></div>
+      </div>
+
+                  <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery8.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 Poster Making Constest</h3></div>
+      </div>
+    
+                        <!-- ITEM 4 -->
+      <div class="gallery-item fade-in">
+        <img src="media/gallery9.jpg">
+        <div class="overlay"><h3>PASUC Regional Cultural and Arts Festival 2026 Oral Interpretation of Poetry</h3></div>
+      </div>
+
+            <div class="gallery-item fade-in">
+        <img src="media/gallery10.jpg">
+        <div class="overlay"><h3>PASUC National Culture and the Arts Festival 2026 5th Place Vocal Duet</h3></div>
+      </div>
+
+            <div class="gallery-item fade-in">
+        <img src="media/gallery11.jpg">
+        <div class="overlay"><h3>PASUC National Culture and the Arts Festival 2026 Poster Making</h3></div>
+      </div>
+
+            <div class="gallery-item fade-in">
+        <img src="media/gallery12.jpg">
+        <div class="overlay"><h3>PASUC National Culture and the Arts Festival 2026 Extemporaneous Speech</h3></div>
+      </div>
+      <!-- 👉 ADD MORE HERE (UNLIMITED) -->
+      <!-- Just copy this block ↓ -->
+      <!--
+      <div class="gallery-item fade-in">
+        <img src="media/your-image.jpg">
+        <div class="overlay"><h3>Achievement</h3></div>
+      </div>
+      -->
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TROUPES -->
+<section class="troupes" id="troupes">
+  <div class="container">
+    <h2 class="section-title">Our Troupes</h2>
+    <p class="section-subtitle">Excellence in every performance art</p>
+
+    <div class="troupes-grid">
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/dulaan.jpg" alt="Dulaang Rizalia">
+          <div class="card-badge">Theater</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Dulaang Rizalia</h3>
+            <i class="fas fa-theater-masks card-icon"></i>
+          </div>
+          <p>Main theater troupe bringing stories to life on stage</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Dulaan.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/himig.jpg" alt="Himig Rizalia">
+          <div class="card-badge">Choir</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Himig Rizalia</h3>
+            <i class="fas fa-music card-icon"></i>
+          </div>
+          <p>Choral ensemble with heavenly voices</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Himig.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/kultura.jpg" alt="Kultura Rizalia">
+          <div class="card-badge">Dance</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Kultura Rizalia</h3>
+            <i class="fas fa-child-reaching"></i>
+          </div>
+          <p>Cultural dance preserving Filipino heritage</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Kultura.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/biswal.jpg" alt="Sining Biswal">
+          <div class="card-badge">Visual Arts</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Sining Biswal Rizalia</h3>
+            <i class="fas fa-palette card-icon"></i>
+          </div>
+          <p>Visual arts creating masterpieces</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Biswal.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/panitikan.jpg" alt="Panitikang Rizalia">
+          <div class="card-badge">Literary Arts</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Panitikang Sining Rizalia</h3>
+            <i class="fas fa-book-open card-icon"></i>
+          </div>
+          <p>Literary arts through poetry and prose</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Panitikan.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/rondalla.jpg" alt="Rondalla">
+          <div class="card-badge">Rondalla Instrument</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Tunog Rizalia Rondalla</h3>
+            <i class="fas fa-guitar card-icon"></i>
+          </div>
+          <p>String ensemble with traditional instruments</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Rondalla.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/BRASS BAND.jpg" alt="Brass Band">
+          <div class="card-badge">Brass Band</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Tunog Rizalia Brass Band</h3>
+            <i class="fas fa-drum card-icon"></i>
+          </div>
+          <p>Marching band with powerful sound</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Brass.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="troupe-card" data-tilt>
+        <div class="image-container">
+          <img src="media/RIZALISTA BAND.jpg" alt="Tunog Rizalista">
+          <div class="card-badge">Contemporary Band</div>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Tunog Rizalista Band</h3>
+            <i class="fas fa-headphones card-icon"></i>
+          </div>
+          <p>Contemporary music pushing boundaries</p>
+          <div class="card-footer">
+            <span class="members"></span>
+            <a href="Band.html" class="join-btn">VISIT</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="news" class="announcements">
+  <div class="container">
+
+    <!-- TITLE -->
+    <h2 class="section-title">Calendar of Activities</h2>
+    <p class="section-subtitle">Latest updates and activities</p>
+
+    <!-- =============================
+         PHOTO PLACEHOLDER GRID
+    ============================== -->
+    <div class="announcement-gallery">
+
+      <img src="https://www.rtu.edu.ph/wp-content/uploads/2025/09/22.jpg" alt="">
+      <img src="https://www.rtu.edu.ph/wp-content/uploads/2025/09/24.jpg" alt="">
+      <img src="https://www.rtu.edu.ph/wp-content/uploads/2025/09/23.jpg" alt="">
+
+
+      <!-- 👉 Add more anytime (up to 12 or more) -->
+
+    </div>
+
+    <!-- =============================
+         FEATURE ANNOUNCEMENT CARD
+    ============================== -->
+    <div class="announcement-highlight">
+
+      <img src="media/news/P1.jpg" alt="Announcement">
+
+      <div class="highlight-content">
+        <h3>𝐓𝐡𝐞 𝐂𝐢𝐭𝐲 𝐨𝐟 𝐋𝐨𝐯𝐞 𝐫𝐨𝐚𝐫𝐞𝐝 𝐰𝐢𝐭𝐡 𝐩𝐫𝐢𝐝𝐞 𝐚𝐬 𝐏𝐀𝐒𝐔𝐂-𝐍𝐂𝐑 𝐨𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐥𝐲 𝐞𝐧𝐭𝐞𝐫𝐞𝐝 𝐭𝐡𝐞 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐬𝐭𝐚𝐠𝐞.</h3>
+        <p>
+          More than 260 student-artists from the National Capital Region filled the streets of Iloilo City with rhythm, color, and cultural pride, launching NCR’s campaign at the 2026 PASUC National Culture and the Arts Festival: PAGSAULOG
+        </p>
+        <a href="https://www.facebook.com/share/p/1Adu5xuWrS/" class="read-more">Read More →</a>
+      </div>
+
+    </div>
+
+        <div class="announcement-highlight">
+
+      <img src="media/news/P2.jpg" alt="Announcement">
+
+      <div class="highlight-content">
+        <h3>𝐑𝐓𝐔 𝐏𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭 𝐉𝐨𝐢𝐧𝐬 𝐒𝐔𝐂 𝐋𝐞𝐚𝐝𝐞𝐫𝐬 𝐚𝐭 𝟏𝟐𝐭𝐡 𝐏𝐀𝐒𝐔𝐂-𝐍𝐂𝐑 𝐑𝐞𝐠𝐢𝐨𝐧𝐚𝐥 𝐂𝐮𝐥𝐭𝐮𝐫𝐞 𝐚𝐧𝐝 𝐀𝐫𝐭𝐬 𝐅𝐞𝐬𝐭𝐢𝐯𝐚𝐥 𝟐𝟎𝟐𝟔</h3>
+        <p>
+          Rizal Technological University (RTU) President Dr. Eugenia Yangco joined fellow state university and college (SUC) leaders from across the National Capital Region
+           at the opening ceremonies of the 12th PASUC-NCR Regional Culture and Arts Festival 2026
+        </p>
+        <a href="https://www.facebook.com/share/p/1CMkCSNcXT/" class="read-more">Read More →</a>
+      </div>
+
+    </div>
+
+
+      <div class="announcement-highlight">
+
+      <img src="media/news/P3.jpg" alt="Announcement">
+
+      <div class="highlight-content">
+        <h3> 𝗟𝗶𝗴𝗵𝘁𝘀, 𝗖𝗮𝗺𝗲𝗿𝗮, 𝗔𝗰𝘁𝗶𝗼𝗻! </h3>
+        <p>
+           With an overwhelming show of acting prowess, Rizalianos came out on top as 𝗖𝗛𝗔𝗠𝗣𝗜𝗢𝗡𝗦 of the Pangdalawang Pag-arte competition—𝙥𝙡𝙖𝙘𝙞𝙣𝙜 𝙍𝙏𝙐 𝙖𝙨 𝙩𝙝𝙚 𝙗𝙚𝙨𝙩 𝙤𝙪𝙩 𝙤𝙛 𝟭𝟲 𝙘𝙤𝙢𝙥𝙚𝙩𝙞𝙣𝙜 𝙧𝙚𝙜𝙞𝙤𝙣𝙨!
+        </p>
+        <a href="https://www.facebook.com/share/p/19iMahH5mY/" class="read-more">Read More →</a>
+      </div>
+
+    </div>
+
+      <div class="announcement-highlight">
+
+      <img src="media/news/P4.jpg" alt="Announcement">
+
+      <div class="highlight-content">
+        <h3> 𝐀𝐫𝐭. 𝐄𝐱𝐩𝐫𝐞𝐬𝐬𝐢𝐨𝐧. 𝐄𝐱𝐜𝐞𝐥𝐥𝐞𝐧𝐜𝐞.</h3>
+        <p>
+          On April 9, 2026, RTU students took on four cultural arts competitions at the PASUC 2026-NCAF held at West Visayas State University, Iloilo City — Poster Making, Extemporaneous Speech, Kundiman, and Vocal Duet — showcasing Rizaliano talents, discipline, and excellence in the national arena.
+        </p>
+        <a href="https://www.facebook.com/share/p/1DyZTQxDPs/" class="read-more">Read More →</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer id="footer" class="footer-rtu">
+
+  <div class="container footer-rtu-grid">
+
+    <!-- LEFT LOGO -->
+    <div class="footer-logo-left">
+      <img src="media/RTU-WHITE-LOGO.png" alt="RTU Logo">
+    </div>
+
+    <!-- IMPORTANT LINKS -->
+    <div class="footer-links">
+      <h4>Troupes facebook page</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/officialRTUKulturaRizalia">Kultura Rizalia</a></li>
+        <li><a href="https://www.facebook.com/himigrizaliaofficialpage">Himig Rizalia</a></li>
+        <li><a href="https://www.facebook.com/rtusiningbiswalboni">Sining Biswal Rizalia</a></li>
+        <li><a href="https://www.facebook.com/RTUTunogRizaliaRondalla">Tunog Rizalia Rondalla</a></li>
+        <li><a href="https://www.facebook.com/DulaangRizaliaBoni">Dulaang Rizalia</a></li>
+        <li><a href="https://www.facebook.com/RTUBrassband">Tunog Rizalia Brass Band</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61564285708726">Tunog Rizalista Band</a></li>
+      </ul>
+    </div>
+
+    <!-- GOVERNMENT LINKS -->
+    <div class="footer-links">
+      <h4>CULTURAL AFFAIRS UNIT LINKS</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/RTUCAC">RTU-Cultural Affairs Unit</a></li>
+        <li><a href="https://www.facebook.com/RTU.StudentandAlumniAffairsServicesUnit">RTU Student and Alumni Affairs Services Unit</a></li>
+        <li><a href="https://www.rtu.edu.ph/">Rizal Technological University</a></li>
+        <li><a href="mailto:cultural@rtu.edu.ph">cultural@rtu.edu.ph</a></li>
+        <li><a href="https://www.officialgazette.gov.ph/">Official Gazette of Republic of the Philippines</a></li>
+      </ul>
+    </div>
+
+    <!-- RIGHT LOGO -->
+    <div class="footer-logo-right">
+      <img src="media/RepublicofthePhilippines.png" alt="Government Logo">
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    Copyright © 2026 | Rizal Technological University
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

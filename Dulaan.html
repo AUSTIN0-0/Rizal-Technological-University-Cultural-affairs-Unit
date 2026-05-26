@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAU Website</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Iosevka Charon Mono -->
+  <link href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka/index.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="troupes.css">
+  <link rel="icon" href="media/CAU.png" type="image/png">
+  <link rel="shortcut icon" href="media/CAU.png" type="image/png">
+</head>
+<body class="bg-gray-50 font-sans">
+
+<!-- HEADER -->
+<!-- HEADER -->
+<header id="main-header" class="header sticky top-0 z-50">
+
+  <div id="header-inner" class="container mx-auto flex items-center justify-between py-4 px-6">
+
+    <!-- LOGO + TEXT -->
+    <div class="flex items-center space-x-4">
+      <img src="media/Dulaan/logo.png" alt="CAU Logo" class="h-20 w-auto object-contain">
+      <span class="cau-gradient text-3xl font-bold">Dulaang Rizalia</span>
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="nav-menu" class="nav-menu">
+
+      <a href="index.html" class="nav-item">Home</a>
+      <a href="About.html" class="nav-item">About</a>
+      <a href="#footer" class="nav-item">Contact</a>
+      <a href="index.html#engagement" class="nav-item">Engagement</a>
+      <a href="index.html#news" class="nav-item">Announcement</a>
+
+      <!-- Dropdown -->
+      <div class="dropdown">
+        <button class="nav-item">Public Information ︾</button>
+        <div class="dropdown-content">
+          <a href="publicinformation.html#sop" class="dropdown-item">SOP</a>
+          <a href="publicinformation.html#legal" class="dropdown-item">Legal Bases</a>
+          <a href="About.html#org" class="dropdown-item">Organizational Structure</a>
+          <a href="About.html#song" class="dropdown-item">RTU Song Lyrics</a>
+        </div>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+<!-- CAROUSEL SECTION -->
+<section class="carousel-section py-12 bg-gray-50">
+  <div class="container mx-auto relative">
+
+    <!-- Carousel Wrapper -->
+    <div id="carousel" class="overflow-hidden relative rounded-lg shadow-lg">
+
+      <!-- Slides Container -->
+      <div id="carousel-inner" class="carousel-inner flex transition-transform duration-500">
+
+    <div class="carousel-item" style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+    <div style="
+     position: relative; 
+     width: 200%; 
+     max-width: 800px; 
+     height: 90%;        /* let height adjust automatically */
+     aspect-ratio: 16/9;     /* maintains ratio without cropping */
+     overflow: hidden; 
+     border-radius: 12px; 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+     background-color: #ffffff98;
+     display: flex; 
+     justify-content: center; 
+     align-items: center;">
+    
+     <img 
+      src="https://scontent.fmnl25-4.fna.fbcdn.net/v/t39.30808-6/558542066_1198214022329755_6325906290397608573_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHFtx-ZAeI7pkTCaqG7s6f6mSxrHWPG9yOZLGsdY8b3I_9-qWq0hbGZTPpVHoXPNJfveirRmCQrgA4uu38rc-sz&_nc_ohc=iFyVp4N8nRMQ7kNvwHKcwvH&_nc_oc=AdpqROCkC92vQRYeWU8Hk7MpwAHrOpeCFood9Kt_t6p_JeILkM93jbecoa6aGj7oRjs&_nc_zt=23&_nc_ht=scontent.fmnl25-4.fna&_nc_gid=xGXe_VO2O8D0LCOAypgwkA&_nc_ss=7a3a8&oh=00_Af1qBXBxH3s-50wkoOYkT7sUKNmyU_bTyBar2qALzbd9Wg&oe=69DDA6CB" 
+      alt="Facebook Image" 
+      style="
+        width: auto; 
+        height: 100%; 
+        max-width: 100%; 
+        object-fit: contain;  /* show full image without cropping */
+        border-radius: 12px;">
+    
+    </div>
+    </div>
+
+    <div class="carousel-item" style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+    <div style="
+     position: relative; 
+     width: 200%; 
+     max-width: 800px; 
+     height: 90%;        /* let height adjust automatically */
+     aspect-ratio: 16/9;     /* maintains ratio without cropping */
+     overflow: hidden; 
+     border-radius: 12px; 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+     background-color: #ffffff98;
+     display: flex; 
+     justify-content: center; 
+     align-items: center;">
+    
+     <img 
+      src="https://scontent.fmnl25-8.fna.fbcdn.net/v/t39.30808-6/550412454_1182930240524800_1981012943710040978_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHhWHyJbRytJt9X674iGQBCJIxajHMhkzIkjFqMcyGTMlTJ6VftgORgHs2wBTNzGyC72Hs7uenvuY48Ogod7jK9&_nc_ohc=AY6cTpqN9WIQ7kNvwHJjeML&_nc_oc=AdpqAXPpdwS2xZC2TEVsXQ9_44isvjn9t20tXcHd8PftImiemVpWy_o9PmPVwiXFe3U&_nc_zt=23&_nc_ht=scontent.fmnl25-8.fna&_nc_gid=QEt7TpIotn9W5mNWWqPFIA&_nc_ss=7a3a8&oh=00_Af1wAPgXUbYZFKPf6vlx7jWg925gtwDHYWFYHP5AnT1s3w&oe=69DDA0E7" 
+      alt="Facebook Image" 
+      style="
+        width: auto; 
+        height: 100%; 
+        max-width: 100%; 
+        object-fit: contain;  /* show full image without cropping */
+        border-radius: 12px;">
+    
+    </div>
+    </div>
+
+    <div class="carousel-item" style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+    <div style="
+     position: relative; 
+     width: 200%; 
+     max-width: 800px; 
+     height: 90%;        /* let height adjust automatically */
+     aspect-ratio: 16/9;     /* maintains ratio without cropping */
+     overflow: hidden; 
+     border-radius: 12px; 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+     background-color: #ffffff98;
+     display: flex; 
+     justify-content: center; 
+     align-items: center;">
+    
+     <img 
+      src="https://scontent.fmnl25-1.fna.fbcdn.net/v/t39.30808-6/493261670_1068606061957219_249736170886350080_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF4vdkeKyajj7zqFyqVcDuedgWelafP-_x2BZ6Vp8_7_Ks11YEDUfKu8lOOniXj1euPb5kgmxohAvoC1iT1LRs_&_nc_ohc=pQ9XQPtPk40Q7kNvwHNa09Z&_nc_oc=AdqehqMB8ISHkAoan7aMZY9Sey9IHuq1kcgc5F9V4vM5oQU9cCHUkB5NlUXeUhZsbZo&_nc_zt=23&_nc_ht=scontent.fmnl25-1.fna&_nc_gid=r303rYVFdqH30TL1yNtClg&_nc_ss=7a3a8&oh=00_Af1yXenPLFJWVFW1zLmqqpmf_3fGOi6yCGVF6LVuYRmrHA&oe=69DDAC7D" 
+      alt="Facebook Image" 
+      style="
+        width: auto; 
+        height: 100%; 
+        max-width: 100%; 
+        object-fit: contain;  /* show full image without cropping */
+        border-radius: 12px;">
+    
+    </div>
+    </div>
+
+        <div class="carousel-item" style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+    <div style="
+     position: relative; 
+     width: 200%; 
+     max-width: 800px; 
+     height: 90%;        /* let height adjust automatically */
+     aspect-ratio: 16/9;     /* maintains ratio without cropping */
+     overflow: hidden; 
+     border-radius: 12px; 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+     background-color: #ffffff98;
+     display: flex; 
+     justify-content: center; 
+     align-items: center;">
+    
+     <img 
+      src="https://scontent.fmnl25-5.fna.fbcdn.net/v/t39.30808-6/492943276_1068606028623889_5958818002830974300_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGU5c3P9QXHnMkvIjdmAZFK0FE6p6NTPmXQUTqno1M-ZeJzsY--rGZfhNiyWxGTeGOCkjlUMMEooW-63cpXAtnf&_nc_ohc=cgb0lkFPEP4Q7kNvwFSR9RQ&_nc_oc=AdpfQaHt9XjXZs_H082ixbBakAPotpPUwp5PLcrRBACc_Epic9nHzLXv2qciWU_lzfg&_nc_zt=23&_nc_ht=scontent.fmnl25-5.fna&_nc_gid=Gs_15YABWGyTw-b8-XH5iQ&_nc_ss=7a3a8&oh=00_Af1vT7QlQdf8GHp_zcAMMNYjibMkdViox6P4OTy8M4CzWw&oe=69DDA65F" 
+      alt="Facebook Image" 
+      style="
+        width: auto; 
+        height: 100%; 
+        max-width: 100%; 
+        object-fit: contain;  /* show full image without cropping */
+        border-radius: 12px;">
+    
+    </div>
+    </div>
+
+    <div class="carousel-item" style="display: flex; justify-content: center; align-items: center; padding: 20px;">
+    <div style="
+     position: relative; 
+     width: 200%; 
+     max-width: 800px; 
+     height: 90%;        /* let height adjust automatically */
+     aspect-ratio: 16/9;     /* maintains ratio without cropping */
+     overflow: hidden; 
+     border-radius: 12px; 
+     box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+     background-color: #ffffff98;
+     display: flex; 
+     justify-content: center; 
+     align-items: center;">
+    
+     <img 
+      src="https://scontent.fmnl25-5.fna.fbcdn.net/v/t39.30808-6/491947260_1061949072622918_8367009846592436312_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF0ZuSVTx9UZVCZh-9yNTtYM3-AjhSS9BQzf4COFJL0FBVxRFboh-Dn18AcMp5qxHNMmMbHAIsobxQ4mUXGS1Cn&_nc_ohc=u-DPkNJyGN8Q7kNvwHJ8_tA&_nc_oc=AdqdCGrLCIjnJr6pipboavKOcrh_02SbJr9RfRax64hFriLlEvYQCYSd5NUO7mAirFg&_nc_zt=23&_nc_ht=scontent.fmnl25-5.fna&_nc_gid=TatDkkh6yK7QC01pRTFGcA&_nc_ss=7a3a8&oh=00_Af1DuMBTSJ7rrLhUnX6QlFggs1QnjS849xqdI1nm9MHa_A&oe=69DD93A9" 
+      alt="Facebook Image" 
+      style="
+        width: auto; 
+        height: 100%; 
+        max-width: 100%; 
+        object-fit: contain;  /* show full image without cropping */
+        border-radius: 12px;">
+    
+    </div>
+    </div>
+
+
+
+    
+    
+
+
+
+
+      </div>
+
+      <!-- ✅ Navigation Buttons (INSIDE) -->
+      <button id="prev" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow z-10">&#10094;</button>
+      <button id="next" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow z-10">&#10095;</button>
+
+      <!-- ✅ Indicators (FIXED COUNT) -->
+      <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+        <span class="indicator w-3 h-3 rounded-full bg-gray-400"></span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CULTURAL AFFAIRS HEAD SECTION -->
+<section class="head-section py-16">
+  <div class="container mx-auto flex flex-col md:flex-row md:space-x-12 items-start">
+
+    <!-- Left Column: Head Picture + Message -->
+  <div class="flex-shrink-0 w-full md:w-96 flex flex-col items-center space-y-4 mb-8 md:mb-0">
+
+  <img src="media/Dulaan/adviser.png"
+       class="rounded-full w-40 h-40 object-cover border-4 border-blue-800 shadow-[0_0_20px_rgba(30,64,175,0.5)]">
+
+  <h3 class="text-2xl font-bold text-white text-center">
+    Mr. Mar Cordova
+  </h3>
+
+  <h4 class="text-l font-bold text-white text-center">
+    Dulaang Rizalia Adviser
+  </h4>
+
+  <div class="bg-white/80 backdrop-blur-md p-8 rounded-3xl border border-blue-200 shadow-xl text-gray-800 text-center hover:scale-105 transition duration-300 md:w-[310px]">
+    <p>
+       We come together to witness a vibrant showcase of artistry, creativity, 
+      and traditions through our Cultural Recital. This event highlights the incredible talents of our different troupes, 
+      each bringing to life the colors, rhythms, music, dance and stories that reflect our diverse cultural heritage. 
+      Every performance is not just an act on stage-it is a tribute to the values customs, and history that  continue 
+      to inspire and unite us as one. As we celebrate the beauty of our shared and rich culture, may this event remind us of the importance 
+      of unity, collaboration, and shared talents. Let each performance serve as a bridge that connects the past and the present, inspiring 
+      everyone while embracing Talents, creativity and innovation. To God be the Glory.
+
+    </p>
+  </div>
+
+</div>
+
+    <!-- Right Column: University Mandate, Mission, Vision, Philosophy -->
+    <div class="flex-1 bg-white/80 backdrop-blur-md p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4">
+     <img src="media/Dulaan/logo.png" alt="Logo" class="w-32 h-32 object-contain">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Dulaang Rizalia Logo</h2>
+      <p>It has the abbreviation of Dulaang Rizalia (D.R.) and translated into Baybayin(Alibata) and the translated D.R. is lying in a 2 divided colored(maroon and Black) rectangular plane that depict the stage of the Theater.
+         Maroon is a dark red color with a brown undertone that can be used in theater productions and can evoke a variety of emotions:
+         Symbolism: Maroon can symbolize passion, sophistication, wisdom, luxury, inner peace, confidence, stability, and drive for success.
+         Emotional response: Maroon can evoke feelings of enthusiasm, warmth, class, and creativity.
+         Black is often considered the ideal color for theater rooms because it absorbs light and enhances the visual depth of the space. It can also create a dramatic contrast and a "frame" effect that draws the eye to the screen.
+
+
+</p>
+
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Brief History of Dulaan</h2>
+      <p class="text-gray-800 mb-4">
+      “Dulaan” refers to theater arts in the Philippines, rooted in pre-colonial storytelling traditions and influenced by 
+      Spanish and American theatrical forms. Early Filipino performances included rituals, folk plays, and religious dramas 
+      like the Senakulo. Over time, Philippine theater evolved into a platform for creative expression, social commentary, 
+      and cultural preservation.
+      </p>
+
+
+
+
+      <h2 class="text-2xl font-bold text-blue-800 mt-6 mb-2">Brief history of Dulaang Rizalia</h2>
+      <p>       RTU Dulaang Rizalia is the university’s official theater group committed to developing students’ 
+        talents in acting, directing, and stage production. The group stages plays that reflect Filipino culture, 
+        values, and contemporary issues. Through performances and workshops, Dulaang Rizalia promotes artistic expression 
+        and critical awareness within the RTU community.</p>
+
+
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- TROUPES -->
+<section class="troupes" id="troupes">
+  <div class="container">
+    <h2 class="section-title">Our Journey</h2>
+    <p class="section-subtitle">Excellence in every performance art</p>
+
+    <div class="troupes-grid">
+
+      <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S1.jpg" alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+         <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S2.jpg"  alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S3.jpg" alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S4.jpg"  alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S5.jpg" alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S6.jpg" alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S7.jpg"  alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S8.jpg" alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+       <div class="troupe-card" data-tilt>
+      <div class="image-container">
+      <img src="media/Dulaan/S9.jpg"  alt="Dulaang Rizalia">
+      </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer id="footer" class="footer-rtu">
+
+  <div class="container footer-rtu-grid">
+
+    <!-- LEFT LOGO -->
+    <div class="footer-logo-left">
+      <img src="media/RTU-WHITE-LOGO.png" alt="RTU Logo">
+    </div>
+
+    <!-- IMPORTANT LINKS -->
+    <div class="footer-links">
+      <h4>Troupes facebook page</h4>
+      <ul>
+          <li>
+          <a href="https://www.facebook.com/DulaangRizaliaBoni" target="_blank">
+          <img src="media/icon/facebook.png" alt="Facebook" class="icon">
+               Dulaang Rizalia Facebook
+          </a>
+          </li>
+
+          <li>
+          <a href="https://www.instagram.com/rtudulaangrizalia?fbclid=IwY2xjawREqGpleHRuA2FlbQIxMABicmlkETFlQ1RReXNmU2JHWmoxOWlLc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHh40_shfucCZvPhHzPnBcT38cfcZGwhjE8YxTEYGY1TyPxXlhiHSCN2zw_HT_aem_ehsA5Zc2lhURc6oeQDHhLQ">
+          <img src="media/icon/instagram.png" alt="Facebook" class="icon">
+                 Dulaang Rizalia Instagram
+          </a>
+          </li>
+
+          <li>
+          <a href="https://www.tiktok.com/@rtudulaangrizalia?fbclid=IwY2xjawREqLBleHRuA2FlbQIxMABicmlkETFlQ1RReXNmU2JHWmoxOWlLc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHt8y9gK0RRKXbhY1KgfR6x0dndzVWDA6aMfNgS68-5fA0F9_glVfLnCQ0uPz_aem_znH11yaUNQeZgalu4-DupA">
+          <img src="media/icon/tik-tok.png" alt="Facebook" class="icon">
+                Dulaang Rizalia Tiktok
+          </a>
+          </li>
+
+          <li>
+          <a href="https://www.facebook.com/RTUTunogRizaliaRondalla" target="_blank">
+          <img src="media/icon/email.png" alt="Facebook" class="icon">
+                Dulaang Rizalia: dulaangrizalia@gmail.com
+          </a>
+          </li>
+
+          <li>
+          <a href="https://www.facebook.com/RTUTunogRizaliaRondalla" target="_blank">
+          <img src="media/icon/phone-call.png" alt="Facebook" class="icon">
+                Dulaang Rizalia Contact No.: 0963 468 4755
+          </a>
+          </li>
+
+        
+      </ul>
+    </div>  
+
+    <!-- GOVERNMENT LINKS -->
+    <div class="footer-links">
+      <h4>CULTURAL AFFAIRS UNIT LINKS</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/RTUCAC">RTU-Cultural Affairs Unit</a></li>
+        <li><a href="https://www.facebook.com/RTU.StudentandAlumniAffairsServicesUnit">RTU Student and Alumni Affairs Services Unit</a></li>
+        <li><a href="https://www.rtu.edu.ph/">Rizal Technological University</a></li>
+        <li><a href="mailto:cultural@rtu.edu.ph">cultural@rtu.edu.ph</a></li>
+        <li><a href="https://www.officialgazette.gov.ph/">Official Gazette of Republic of the Philippines</a></li>
+      </ul>
+    </div>
+
+    <!-- RIGHT LOGO -->
+    <div class="footer-logo-right">
+      <img src="media/RepublicofthePhilippines.png" alt="Government Logo">
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    Copyright © 2026 | Rizal Technological University
+  </div>
+
+</footer>
+
+<!-- JOIN US POPUP -->
+<div id="joinPopup" class="join-popup">
+  <div class="join-box">
+
+    <!-- LOGO PLACEHOLDER -->
+    <div class="logo-holder">
+      <img src="media/Dulaan/logo.png" alt="Logo">
+    </div>
+
+    <!-- TEXT -->
+    <h2>Inquire Now</h2>
+    <p>
+      Do you have questions<br>
+      Message us now on our Facebook page.
+    </p>
+
+    <!-- BUTTON -->
+    <a href="https://www.facebook.com/DulaangRizaliaBoni" target="_blank" class="fb-btn">
+      Message Us
+    </a>
+
+    <!-- CLOSE -->
+    <span class="close-btn" onclick="closePopup()">✕</span>
+
+  </div>
+</div>
+<div id="miniApply" class="mini-apply" onclick="openPopup()">
+  Contact us
+</div>
+
+
+
+
+<script>
+const header = document.getElementById("main-header");
+
+let lastScroll = 0;
+let ticking = false;
+const delta = 10; // min scroll before action
+const headerHeight = header.offsetHeight;
+
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    window.requestAnimationFrame(() => {
+      const currentScroll = window.scrollY;
+
+      // Ignore tiny scrolls
+      if (Math.abs(currentScroll - lastScroll) > delta) {
+        if (currentScroll > lastScroll && currentScroll > headerHeight) {
+          // Scroll Down → Hide header
+          header.style.transform = `translateY(-${headerHeight}px)`;
+        } else if (currentScroll + window.innerHeight < document.body.scrollHeight) {
+          // Scroll Up → Show header
+          header.style.transform = "translateY(0)";
+        }
+        lastScroll = currentScroll;
+      }
+
+      ticking = false;
+    });
+    ticking = true;
+  }
+});
+let index = 0;
+const slides = document.getElementById("carousel-inner");
+const totalSlides = document.querySelectorAll(".carousel-item").length;
+
+function updateCarousel() {
+  slides.style.transform = `translateX(-${index * 100}%)`;
+}
+
+document.getElementById("next").onclick = () => {
+  index = (index + 1) % totalSlides;
+  updateCarousel();
+};
+
+document.getElementById("prev").onclick = () => {
+  index = (index - 1 + totalSlides) % totalSlides;
+  updateCarousel();
+};
+
+/* ❌ REMOVE THIS
+setInterval(() => {
+  index = (index + 1) % totalSlides;
+  updateCarousel();
+}, 5000);
+*/
+
+let shown = false;
+
+// Show popup when reaching bottom
+window.addEventListener("scroll", () => {
+  if (shown) return;
+
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 50) {
+    document.getElementById("joinPopup").classList.add("show");
+    shown = true;
+  }
+});
+
+// Close popup → show mini button
+function closePopup() {
+  document.getElementById("joinPopup").classList.remove("show");
+  document.getElementById("miniApply").classList.add("show");
+}
+
+// Reopen popup from mini button
+function openPopup() {
+  document.getElementById("joinPopup").classList.add("show");
+  document.getElementById("miniApply").classList.remove("show");
+}
+
+const toggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("nav-menu");
+
+toggle.addEventListener("click", () => {
+  toggle.classList.toggle("active");
+  menu.classList.toggle("active");
+});
+</script>
+</body>
+</html>

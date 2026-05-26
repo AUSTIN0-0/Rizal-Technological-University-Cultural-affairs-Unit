@@ -1,0 +1,982 @@
+/* =============================
+   HEADER & LOGO
+============================= */
+#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(7, 62, 135, 0.753);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
+}
+
+/* Optional: Inner content padding */
+#header-inner {
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo / Text */
+#header-inner img {
+  height: 4rem;
+  transition: transform 0.3s ease;
+}
+
+#header-inner .cau-gradient {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #CE1126, #FCD116, #0038A8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+  animation: gradientMove 4s linear infinite;
+  transition: transform 0.3s ease;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Optional nav links */
+.nav-item, .nav-link {
+  margin-left: 1rem;
+  font-weight: 600;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover, .nav-link:hover {
+  color: #FFD700;
+}
+/* Logo Text */
+.cau-text {
+  font-family: "Iosevka", monospace;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.cau-text:hover {
+  transform: scale(1.05);
+  color: #66a0f1; /* hover highlight */
+}
+
+/* Gradient text for Cultural Affairs Unit */
+.cau-gradient {
+  font-family: "Iosevka", monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #CE1126, #FCD116, #01153f, ); /* red, yellow, blue */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+  animation: gradientMove 4s linear infinite;
+}
+
+/* Animate gradient */
+@keyframes gradientMove {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* =============================
+   NAVIGATION LINKS
+============================= */
+.nav-item, .nav-link {
+  position: relative;
+  display: inline-block;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Hover underline animation */
+.nav-item::after, .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #FFD700; /* gold highlight */
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover::after, .nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-item:hover, .nav-link:hover {
+  color: #f3de68;
+}
+
+.nav-item.active, .nav-link.active {
+  color: #1E40AF;
+}
+
+.nav-item.active::after, .nav-link.active::after {
+  width: 100%;
+}
+
+/* =============================
+   DROPDOWN MENUS
+============================= */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #170290b4;
+  min-width: 200px;
+  margin-top: 0.5rem;
+  border-radius: 6px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  opacity: 0;
+  transform: translateY(-10px); 
+  transition: all 0.3s ease;
+  z-index: 50;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dropdown-item {
+  display: block;
+  padding: 0.5rem 1rem;
+  transition: background 0.2s, color 0.2s;
+  color: #f9f9f9;
+}
+
+.dropdown-item:hover {
+  background-color: #bdd106;
+  color: #fff;
+}
+
+/* =============================
+   CAROUSEL STYLING
+   ============================= */
+
+   
+
+#carousel {
+  height: 70vh;
+}
+
+.carousel-inner,
+.carousel-item {
+  height: 100%;
+}
+.carousel-inner {
+  display: flex;
+  width: 100%; /* 100% per slide */
+}
+
+.carousel-item {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+#carousel {
+  height: 70vh; /* 🔥 main fix */
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 removes all gaps */
+  display: block;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 40vh;
+  }
+}
+
+@media (max-width: 768px) {
+  #carousel {
+    height: 50vh;
+  }
+}
+.carousel-section {
+  margin-top: 300px;
+}
+
+:root {
+  --header-height: 90px;
+}
+
+#main-header {
+  height: var(--header-height);
+}
+
+.carousel-section {
+  margin-top: var(--header-height);
+}
+
+
+.indicator.active {
+  background-color: #1E40AF; /* Tailwind blue-800 */
+}
+
+/* =============================
+   RESPONSIVE / MOBILE (Future)
+============================= */
+/* =============================
+   RESPONSIVE / MOBILE
+============================= */
+@media (max-width: 768px) {
+
+  /* HEADER CONTAINER */
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 15px;
+    text-align: center;
+  }
+
+  /* LOGO */
+  .logo {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  /* NAVIGATION */
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    background: white;
+    position: static; /* FIX: remove absolute to avoid overlap issues */
+    width: 100%;
+    display: flex; /* show it for now */
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  nav ul li {
+    text-align: center;
+  }
+
+  /* HEADER TEXT (VERY IMPORTANT) */
+  .header-text,
+  .hero-text,
+  h1 {
+    font-size: 22px; /* reduce large desktop text */
+    line-height: 1.3;
+    padding: 0 10px;
+  }
+
+  p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    height: auto; /* prevent overflow */
+    padding: 40px 20px;
+  }
+
+  /* IMAGES */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* SECTIONS / CONTAINERS */
+  .container,
+  .section {
+    padding: 20px 15px;
+  }
+}
+
+/* =============================
+   BACKGROUND OVERLAY & BLUR (Cards / Sections)
+============================= */
+.bg-card {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.bg-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('media/your-image.jpg'); /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.7; /* adjust opacity here */
+  z-index: 0;
+}
+
+.bg-card > * {
+  position: relative; /* ensures content is above background */
+  z-index: 1;
+}
+
+/* =============================
+   GALLERY SECTION
+============================= */
+.gallery-section {
+  background: linear-gradient(to bottom, #f9fafb, #e5e7eb);
+  padding: 60px 0;
+}
+
+/* =============================
+   GALLERY GRID
+============================= */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* =============================
+   GALLERY ITEM
+============================= */
+/* Gallery Item */
+.gallery-item {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;            /* 🔑 flex to center image */
+  justify-content: center;  /* center horizontally */
+  align-items: center;      /* center vertically */
+  background: #ffffff;         /* fallback for empty space */
+}
+
+/* Image */
+.gallery-item img {
+  max-width: 100%;   /* don’t exceed container width */
+  max-height: 100%;  /* don’t exceed container height */
+  display: block;
+  object-fit: contain; /* fits entirely without cropping */
+  object-position: center; /* centers the image */
+  transition: transform 0.5s ease;
+}
+
+/* =============================
+   OVERLAY
+============================= */
+.gallery-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 16px;
+}
+
+/* Hover effects */
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+/* =============================
+   TEXT STYLE
+============================= */
+.gallery-item h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.gallery-item p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin: 0.3rem 0 0 0;
+}
+
+/* =============================
+   FADE-IN ANIMATION
+============================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =============================
+   SECTION BASE
+============================= */
+.troupes {
+  padding: 90px 0;
+  background: 
+    linear-gradient(rgba(5, 5, 210, 0), rgba(10, 1, 66, 0.826)),
+    url('media/troupebackdrop.png') center/cover no-repeat;
+  color: white;
+}
+
+.troupes .container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* =============================
+   TITLES
+============================= */
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #547cff;
+  margin-bottom: 50px;
+}
+
+/* =============================
+   GRID (4 x 2)
+============================= */
+.troupes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* =============================
+   CARD (NEW STYLE)
+============================= */
+.troupe-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 280px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+}
+
+/* Glow border effect */
+.troupe-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 1px;
+  background: linear-gradient(135deg, #FFD700, #3B82F6);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* =============================
+   IMAGE
+============================= */
+.image-container {
+  position: absolute;
+  inset: 0;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* =============================
+   OVERLAY CONTENT
+============================= */
+.card-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  transition: 0.4s;
+}
+
+/* Title */
+.card-header h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Description hidden initially */
+.card-content p {
+  font-size: 0.85rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+/* Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+.members {
+  font-size: 0.75rem;
+  color: #cbd5f5;
+}
+
+/* Button */
+.join-btn {
+  background: linear-gradient(135deg, #FFD700, #facc15);
+  color: black;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Badge */
+.card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255,255,255,0.9);
+  color: #0B2C5F;
+  font-size: 0.7rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+/* =============================
+   HOVER EFFECT (MAIN MAGIC 🔥)
+============================= */
+.troupe-card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.troupe-card:hover img {
+  transform: scale(1.15);
+}
+
+.troupe-card:hover .card-content p,
+.troupe-card:hover .card-footer {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 1024px) {
+  .troupes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .troupes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =============================
+   SECTION BASE
+============================= */
+.announcements {
+  padding: 80px 0;
+  background: #f1f5f9; /* light neutral */
+}
+
+/* =============================
+   GALLERY GRID (TOP)
+============================= */
+.announcement-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* 🔥 bigger */
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.announcement-gallery img {
+  width: 500%;
+  height: 500px; /* 🔥 taller = portrait */
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.announcement-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* =============================
+   FEATURE CARD (BOTTOM)
+============================= */
+.announcement-highlight {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: linear-gradient(135deg, #ffffff, #e0f2fe); /* light blue tone */
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.announcement-highlight:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.announcement-highlight img {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* CONTENT */
+.highlight-content h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1E3A8A;
+  margin-bottom: 10px;
+}
+
+.highlight-content p {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.read-more {
+  color: #1E40AF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  color: #3B82F6;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 768px) {
+  .announcement-highlight {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .announcement-highlight img {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+  .head-section {
+  position: relative;
+  padding: 80px 0;   /* already here */
+  padding-top: 160px; /* add extra instead of margin */
+  margin-top: 0;      /* remove this */
+  background: 
+    linear-gradient(to bottom, rgba(0, 11, 61, 0.919), rgba(108, 115, 2, 0.147)),
+    url('media/headbackdrop.png') center/cover no-repeat;
+}
+
+
+/* =============================
+   FOOTER BASE
+============================= */
+.footer-rtu {
+  background: #1E40AF; /* deep blue */
+  color: white;
+  padding-top: 50px;
+}
+
+/* =============================
+   GRID LAYOUT
+============================= */
+.footer-rtu-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 1fr;
+  gap: 40px;
+  padding: 0 40px;
+  align-items: start;
+}
+
+/* =============================
+   LOGOS
+============================= */
+.footer-logo-left img,
+.footer-logo-right img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Optional control */
+.footer-logo-left img {
+  max-height: 180px;
+}
+
+.footer-logo-right img {
+  max-height: 200px;
+}
+/* =============================
+   LINK COLUMNS
+============================= */
+.footer-links h4 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 8px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 5px;
+}
+
+/* LINKS */
+.footer-links a {
+  display: inline-block;
+  padding: 6px 0;
+}
+
+.footer-links a:hover {
+  color: #FFD700;
+  padding-left: 5px;
+}
+
+.footer-links li {
+  transition: transform 0.2s ease;
+}
+
+.footer-links li:hover {
+  transform: translateX(5px);
+}
+
+/* =============================
+   BOTTOM BAR
+============================= */
+.footer-bottom {
+  background: black;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+.footer-logo-left img {
+  height: 225px;
+  width: auto;
+}
+
+.footer-logo-right img {
+  height: 250px;
+  width: auto;
+  opacity: 0.35;
+}
+
+
+/* =============================
+   SCROLL SNAP (FULL PAGE)
+============================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+}
+
+/* Apply to ALL sections */
+section {
+  
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-top: 90px;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Animate to X */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* NAV DEFAULT (DESKTOP) */
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(7, 62, 135, 0.95);
+    backdrop-filter: blur(10px);
+
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: 0.3s ease;
+  }
+
+  .nav-menu.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* Dropdown fix for mobile */
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .footer-rtu-grid {
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-logo-left,
+  .footer-logo-right {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .footer-rtu-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 0 20px;
+  }
+
+  .footer-links h4 {
+    font-size: 0.9rem;
+  }
+
+  .footer-links a {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-logo-left {
+    order: 1;
+  }
+
+  .footer-links:nth-child(2) {
+    order: 2;
+  }
+
+  .footer-links:nth-child(3) {
+    order: 3;
+  }
+
+  .footer-logo-right {
+    order: 4;
+  }
+}
+
+/* Default hidden */
+.dropdown-content {
+  display: none;
+}
+
+/* Show when active */
+.dropdown-content.show {
+  display: block;
+}

@@ -1,0 +1,29 @@
+# Normalize all text files
+* text=auto
+
+# HTML
+*.html text eol=lf
+
+# CSS
+*.css text eol=lf
+
+# JavaScript
+*.js text eol=lf
+
+# Images (media folder)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+
+# Videos
+*.mp4 binary
+*.mov binary
+
+# Audio (for band)
+*.mp3 binary
+*.wav binary
+
+# Logs
+*.log -diff
